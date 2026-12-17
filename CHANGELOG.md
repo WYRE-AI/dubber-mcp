@@ -49,6 +49,10 @@ and drop `query` from `dubber_recordings_list`.
 Kept from v2.0.0: `dubber_recordings_get_link`, `dubber_groups_list_unidentified_dub_points`,
 `dubber_dub_points_list` paging, and the other v2.0.0 read-tool changes below.
 
+### Changed
+
+- Release images are now signed with cosign keyless signing (Sigstore, GitHub OIDC), by digest. The release workflow pin moves to `WYRE-AI/reusable-workflows@4c8ca03`, and the caller grants `actions: read` where it was missing. See "Verifying the image" in the README.
+
 ## [2.0.0]
 
 This was a breaking release: the server became read-only.
